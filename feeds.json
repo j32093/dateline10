@@ -1,0 +1,224 @@
+[
+ {
+  "name": "BBC News",
+  "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "country": "GB",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "The Guardian",
+  "url": "https://www.theguardian.com/world/rss",
+  "country": "GB",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "Deutsche Welle",
+  "url": "https://rss.dw.com/rdf/rss-en-all",
+  "country": "DE",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "France 24",
+  "url": "https://www.france24.com/en/rss",
+  "country": "FR",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "Al Jazeera",
+  "url": "https://www.aljazeera.com/xml/rss/all.xml",
+  "country": null,
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "NHK World",
+  "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+  "country": "JP",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+  "country": "AU",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "RNZ",
+  "url": "https://www.rnz.co.nz/rss/world.xml",
+  "country": "NZ",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "CBC News",
+  "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+  "country": "CA",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "Times of India",
+  "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+  "country": "IN",
+  "status": "starter list: not yet checked"
+ },
+ {
+  "name": "Daily Sabah",
+  "url": "https://www.dailysabah.com/rss/home-page",
+  "country": "TR",
+  "status": "listed on a public feed directory or seen returning live items",
+  "note": "Its own RSS page lists this address. A source I found describes it as close to the Turkish government, so pair it with an independent outlet."
+ },
+ {
+  "name": "Dawn",
+  "url": "https://www.dawn.com/feeds/home",
+  "country": "PK",
+  "status": "listed on a public feed directory or seen returning live items"
+ },
+ {
+  "name": "Premium Times",
+  "url": "https://www.premiumtimesng.com/feed",
+  "country": "NG",
+  "status": "listed on a public feed directory or seen returning live items"
+ },
+ {
+  "name": "Vanguard",
+  "url": "https://www.vanguardngr.com/feed",
+  "country": "NG",
+  "status": "listed on a public feed directory or seen returning live items"
+ },
+ {
+  "name": "The Guardian Nigeria",
+  "url": "https://guardian.ng/feed",
+  "country": "NG",
+  "status": "listed on a public feed directory or seen returning live items"
+ },
+ {
+  "name": "Mail & Guardian",
+  "url": "https://mg.co.za/feed",
+  "country": "ZA",
+  "status": "listed on a public feed directory or seen returning live items"
+ },
+ {
+  "name": "Daily Maverick",
+  "url": "https://www.dailymaverick.co.za/dmrss/",
+  "country": "ZA",
+  "status": "listed on a public feed directory or seen returning live items"
+ },
+ {
+  "name": "Capital FM Kenya",
+  "url": "https://www.capitalfm.co.ke/news/feed",
+  "country": "KE",
+  "status": "listed on a public feed directory or seen returning live items",
+  "note": "The outlet also uses capitalfm.africa; if this stops working, check its site for the new address."
+ },
+ {
+  "name": "KBC Kenya",
+  "url": "https://www.kbc.co.ke/feed",
+  "country": "KE",
+  "status": "listed on a public feed directory or seen returning live items",
+  "note": "Kenya Broadcasting Corporation, the state broadcaster."
+ },
+ {
+  "name": "Rappler",
+  "url": "https://www.rappler.com/feed/",
+  "country": "PH",
+  "status": "listed on a public feed directory or seen returning live items"
+ },
+ {
+  "name": "Antara News (English)",
+  "url": "https://en.antaranews.com/rss/news.xml",
+  "country": "ID",
+  "status": "listed on a public feed directory or seen returning live items",
+  "note": "Indonesia's national news agency."
+ },
+ {
+  "name": "Punch",
+  "url": "https://punchng.com/feed/",
+  "country": "NG",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "NPR",
+  "url": "https://feeds.npr.org/1001/rss.xml",
+  "country": "US",
+  "status": "address from memory, not confirmed: run the Check feeds workflow",
+  "note": "Check NPR's terms for reuse."
+ },
+ {
+  "name": "PBS NewsHour",
+  "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+  "country": "US",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "Mexico News Daily",
+  "url": "https://mexiconewsdaily.com/feed/",
+  "country": "MX",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "Buenos Aires Times",
+  "url": "https://www.batimes.com.ar/feed",
+  "country": "AR",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "The Moscow Times",
+  "url": "https://www.themoscowtimes.com/rss/news",
+  "country": "RU",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "Kyiv Independent",
+  "url": "https://kyivindependent.com/feed/",
+  "country": "UA",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "The Times of Israel",
+  "url": "https://www.timesofisrael.com/feed/",
+  "country": "IL",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "Arab News",
+  "url": "https://www.arabnews.com/rss.xml",
+  "country": "SA",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "The Straits Times",
+  "url": "https://www.straitstimes.com/news/world/rss.xml",
+  "country": "SG",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "VnExpress International",
+  "url": "https://e.vnexpress.net/rss/news.rss",
+  "country": "VN",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "Bangkok Post",
+  "url": "https://www.bangkokpost.com/rss/data/topstories.xml",
+  "country": "TH",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "The Daily Star (Bangladesh)",
+  "url": "https://www.thedailystar.net/frontpage/rss.xml",
+  "country": "BD",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ },
+ {
+  "name": "China Daily",
+  "url": "https://www.chinadaily.com.cn/rss/world_rss.xml",
+  "country": "CN",
+  "status": "address from memory, not confirmed: run the Check feeds workflow",
+  "note": "State-run outlet."
+ },
+ {
+  "name": "South China Morning Post",
+  "url": "https://www.scmp.com/rss/91/feed",
+  "country": "HK",
+  "status": "address from memory, not confirmed: run the Check feeds workflow"
+ }
+]
